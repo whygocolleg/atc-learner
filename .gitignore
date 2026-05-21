@@ -1,0 +1,29 @@
+.env
+.env.*
+!.env.example
+
+node_modules/
+.next/
+out/
+build/
+coverage/
+
+venv/
+__pycache__/
+*.py[cod]
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+
+# 로그 파일
+*.log
+*.err.log
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code 로컬 설정
+.claude/
